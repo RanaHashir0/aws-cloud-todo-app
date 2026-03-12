@@ -3,7 +3,7 @@ frontend:
   phases:
     preBuild:
       commands:
-        - npm ci
+        - npm install --legacy-peer-deps
         - npm run lint          # Step 10.1 — static code analysis
         - npm audit --audit-level=moderate || true  # Step 10.2 — dependency scan
     build:
